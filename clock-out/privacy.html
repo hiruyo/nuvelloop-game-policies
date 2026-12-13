@@ -6,22 +6,34 @@
 <nav><a href="#ko">한국어</a><a href="#en" lang="en">English</a></nav></header>
 <main>
 <section id="ko" lang="ko"><h1>개인정보처리방침</h1>
-<p>이 게임은 기기에서 게스트로 플레이합니다. 회원 가입, Google 로그인, 서버 프로필, 클라우드 저장 기능이 없습니다. Google 계정이나 Google Play 구매 기록은 이 게임에서 삭제할 수 없습니다.</p>
+<p>현재 공개된 게스트 전용 버전은 가입, Google 로그인, 서버 계정 및 클라우드 저장을 지원하지 않습니다. 아래 계정 관련 설명은 추후 설정에 로그인 기능이 제공되는 버전에만 적용됩니다.</p>
 <h2>수집 및 이용</h2>
-<p>진행도, 아이템, 코인, 통계, 플레이 이벤트, 설정과 모의 거래 기록은 플레이 재개와 보상 계산을 위해 해당 기기에 삭제할 때까지 저장합니다. 현재 기본 빌드는 이를 운영 서버로 보내지 않으며 Google 로그인 정보나 Google 프로필을 수집하지 않습니다. 직접 내보낸 파일의 보관과 공유는 이용자가 관리합니다.</p>
+<p>게스트 전용 버전에서 진행도, 아이템, 코인, 통계, 플레이 이벤트, 설정과 모의 거래 기록은 플레이 재개와 보상 계산을 위해 해당 기기에 삭제할 때까지 저장합니다. 게스트 전용 기본 빌드는 이를 운영 서버로 보내지 않으며 Google 로그인 정보나 Google 프로필을 수집하지 않습니다. 직접 내보낸 파일의 보관과 공유는 이용자가 관리합니다.</p>
 <p>기본 빌드에서는 실결제와 운영 광고를 제공하지 않습니다. 별도 광고 테스트 빌드에서 Google AdMob 및 동의 화면 사용 시 IP 주소, 기기 식별자, 광고 상호작용, 진단 정보와 동의 상태가 광고 제공, 측정, 부정 사용 방지를 위해 Google로 전송될 수 있습니다.</p>
 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a><p>Nuvelloop Studio는 문의자의 이메일 주소, 문의 내용과 첨부물을 응답, 본인 확인 및 삭제 처리에만 사용합니다. 지원 메일 접근을 담당자로 제한하며 개인정보를 판매하지 않습니다. 이 안내 사이트는 GitHub Pages에서 호스팅되며 보안을 위해 GitHub가 IP 주소를 기록할 수 있습니다.</p>
+<h2>선택적 계정 연결 버전</h2>
+<p>로그인하면 Firebase Authentication에서 게임용 사용자 ID, 이메일, 인증 제공자와 인증 세션을 처리합니다. Google 로그인 시 Google 인증 토큰을 사용합니다. 심사용 이메일 계정의 비밀번호는 인증에만 사용하며 게임 저장 기록에 포함하지 않습니다. 로그인하지 않아도 플레이할 수 있습니다.</p>
+<p>기기 간 복구를 위해 로그인한 사용자의 진행도, 업적, 설정, 코인·아이템 및 게임 내 테스트 거래 상태를 사용자별로 Cloud Firestore에 보관합니다. 게스트 기록 복사는 선택 사항입니다. 선택형 플레이 통계는 기기에만 보관됩니다. 로그아웃하면 동기화가 중단되며 기기에 분리된 사본이 남을 수 있습니다.</p>
+<p>계정과 클라우드 기록은 회원 탈퇴 시까지 보관합니다. 앱에서 본인 확인 후 정상 처리되면 인증 계정과 활성 클라우드 기록 및 해당 기기의 계정 사본을 삭제합니다. 웹 요청과 법정 보관 기간은 아래 기준을 따릅니다. 다른 기기, 연결 해제된 사본 및 게스트 저장은 각 기기에서 별도로 지우세요.</p>
+<p>Play Games가 포함된 경우 플랫폼이 자동 인증을 시도하며 플레이어 ID를 이용합니다. 도장 등록을 선택하면 첫 퇴근 업적과 점수가 Google Play Games에 전달되고 순위표에 공개될 수 있습니다. 지원되는 구매의 복원을 요청하면 상품 ID와 구매 토큰을 서버와 Google Play에서 검증합니다. 게임 계정 삭제는 Google 계정·Play 거래 또는 Play Games 기록 삭제와 별개입니다.</p>
+<p>인증·저장·게임 서비스 제공을 위해 Google Firebase 및 Google Play를 사용하며, HTTPS 등으로 전송합니다. 서비스 위치에 따라 국외 처리가 있을 수 있습니다. Google 자체 기록은 Google의 정책 및 사용자 설정을 따릅니다.</p>
 <p>이용자와 법정대리인은 아래 이메일로 열람, 정정, 삭제, 처리 정지 또는 동의 철회를 요청할 수 있습니다.</p>
 <h2>처리 및 보관 기간</h2>
 <p>본인 확인 후 30일 이내에 개발사가 보유한 요청 대상 자료를 삭제합니다. 요청 처리 메일 등 지원 메일과 첨부물은 문의 종결 후 30일 이내에 삭제합니다.</p>
 <p>한국 전자상거래법 시행령 제6조가 적용되는 경우에만 계약·청약철회 및 대금결제·공급 기록은 5년, 소비자 불만·분쟁 처리 기록은 3년, 표시·광고 기록은 6개월간 필요한 부분만 별도 보관 후 파기합니다. 일반 게임 기록에는 적용하지 않습니다.</p>
 <p>Nuvelloop Studio · <a href="mailto:site.support.kr@gmail.com">site.support.kr@gmail.com</a></p><nav><a href="delete-account.html#ko">계정 및 데이터 삭제 요청</a><a href="terms.html#ko">이용약관</a></nav></section>
 <section id="en" lang="en"><h1>Privacy policy</h1>
-<p>This game runs locally as a guest. It has no sign-up, Google Sign-In, server profiles or cloud saves. The game cannot delete your Google Account or Google Play purchase history.</p>
+<p>The current guest-only version has no sign-up, Google Sign-In, server account or cloud save. Account features below apply only to future builds that offer sign-in in Settings.</p>
 <h2>Data and purposes</h2>
-<p>Progress, items, coins, statistics, play events, settings and simulated transactions stay on your device until cleared for resuming play and calculating rewards. The current default build does not upload them to a production server or collect Google sign-in details or profiles. You control exported files.</p>
+<p>In guest-only builds, progress, items, coins, statistics, play events, settings and simulated transactions stay on your device until cleared for resuming play and calculating rewards. The guest-only build does not upload them to a production server or collect Google sign-in details or profiles. You control exported files.</p>
 <p>The default build has no live purchases or production ads. In separate ad test builds, Google AdMob and consent tools may send IP addresses, device identifiers, ad interactions, diagnostics and consent choices to Google for ad delivery, measurement and fraud prevention.</p>
 <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a><p>Nuvelloop Studio uses your email address, message and attachments only for support, verification and deletion. Access is limited to support staff. We do not sell personal data. GitHub Pages hosts this site and may log IP addresses for security.</p>
+<h2>Versions with optional accounts</h2>
+<p>When you sign in, Firebase Authentication processes your game user ID, email, provider and session. Google Sign-In uses a Google identity token. Review passwords are used for authentication and are not included in game saves. You can play without signing in.</p>
+<p>For cross-device recovery, Cloud Firestore holds signed-in progress, achievements, settings, coins, items and in-game test transaction state by user. Copying guest data is optional. Opt-in play statistics remain local. Sign-out stops sync but can leave a separate local copy.</p>
+<p>Account and cloud data are kept until account deletion. Successful verified in-app deletion removes the authentication account, active cloud save and that device’s account copy. Web requests and legal exceptions follow the periods below. Clear other devices, detached copies and guest saves separately.</p>
+<p>Where Play Games is included, the platform attempts automatic authentication and uses a player ID. Choosing to post stamps submits the first-clear achievement and score to Google Play Games and may display your score publicly. For supported purchase restoration, the server verifies product IDs and purchase tokens with Google Play. Game account deletion does not delete your Google Account, Play transactions or Play Games data.</p>
+<p>Google Firebase and Google Play provide authentication, saves and platform services. Data is transmitted using secure connections such as HTTPS and may be processed internationally. Google’s own records follow its policies and your settings.</p>
 <p>Users and legal guardians can contact us below for access, correction, erasure, restriction or withdrawal of consent.</p>
 <h2>Processing and retention</h2>
 <p>We erase the requested developer-held data within 30 days of verification. We delete support email, including deletion correspondence, and attachments within 30 days after case closure.</p>
